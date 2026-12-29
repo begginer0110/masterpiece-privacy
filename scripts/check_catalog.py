@@ -43,12 +43,25 @@ def check_bundles(previous):
     print(len(bundles), 'bundles,', len(files), 'distinct Wikimedia files')
 
 
+def widget_rows(items):
+    photos = {}
+    for row in items:
+        data = (MUSEUM / 'images' / (row['id'] + '.webp')).read_bytes()
+        key = hashlib.sha256(data).digest()
+        row['photoID'] = photos.setdefault(key, row['id'])
+        if row['photoID'] == row['id']:
+            row.pop('photoID')
+    fields = ('id', 'title', 'artist', 'image', 'era', 'medium', 'photoID')
+    return [{k: x[k] for k in fields if x.get(k) or k == 'artist'} for x in items]
+
+
 def check_museum():
     items = json.loads((MUSEUM / 'emuseum.json').read_text())
     widget = json.loads((MUSEUM / 'emuseum_widget.json').read_text())
     ids = check_items(items)
     assert not set(ids).intersection(check_items(json.loads((MUSEUM / 'pending-images.json').read_text())))
-    assert widget == [{k: x[k] for k in ('id', 'title', 'artist', 'image')} for x in items]
+    expected = [dict(item) for item in items]
+    assert widget == widget_rows(expected) and expected == items, 'Refresh photo IDs and widget metadata'
     for x in items:
         file = x['id'] + '.webp'
         assert x['image'].endswith('/images/' + file) and x['glsv'] == '1' and x['pageURL'], file
