@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import hashlib
+import re
 import subprocess
 import sys
 
@@ -21,12 +22,14 @@ def check_bundles(previous):
     assert previous.keys() <= bundles.keys(), 'Existing bundles removed'
     files = set()
     for key, bundle in bundles.items():
+        assert re.fullmatch(r'com\.masterpiece\.bundle\.[a-zA-Z0-9_-]+', key), 'Free catalog only'
+        assert type(bundle['version']) is int and bundle['version'] >= 1, key
         assert bundle['category'] in ['작가별', '사조·시대별', '주제별', '주제·테마', '미술관별', '계절·날씨'], key
         items = check_items(bundle['artworks'])
         names = {a['wikimediaFile'] for a in items.values()}
         assert len(names) == bundle['artworkCount'] == len(items) > 0, key
         assert bundle['previewFileNames'] and set(bundle['previewFileNames']) <= names, key
-        assert all(n and Path(n).name == n and n not in ('.', '..') for n in names), key
+        assert all(n and Path(n).name == n and not n.startswith('.') for n in names), key
         files.update(names)
         if key in previous:
             old = previous[key]
@@ -71,6 +74,14 @@ def check_museum():
 
 
 if __name__ == '__main__':
+    if sys.argv[1:] == ['--rebuild-widget']:
+        source = MUSEUM / 'emuseum.json'
+        rows = json.loads(source.read_text())
+        check_items(rows)
+        widget = widget_rows(rows)
+        source.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + '\n')
+        (MUSEUM / 'emuseum_widget.json').write_text(json.dumps(widget, ensure_ascii=False) + '\n')
+        sys.argv.pop()
     old = {}
     if len(sys.argv) > 1:
         old = check_items(json.loads(subprocess.check_output(['git', 'show', sys.argv[1] + ':bundles.json'], cwd=ROOT)))
