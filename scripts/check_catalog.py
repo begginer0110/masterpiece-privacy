@@ -32,6 +32,14 @@ def check_bundles(previous):
             old = previous[key]
             changed = [(a['id'], a['wikimediaFile']) for a in old['artworks']] != [(a['id'], a['wikimediaFile']) for a in items.values()]
             assert bundle['version'] >= old['version'] + int(changed), key + ' needs a version bump'
+    rights = json.loads((ROOT / 'commons-rights.json').read_text())
+    for name in files:
+        assert name in rights, name + ' missing Commons record'
+        record = rights[name]
+        assert record['pageID'] and record['license'] and record['retrieved'], name
+        assert record['source'].startswith('https://commons.wikimedia.org/wiki/'), name
+        if record['license'].startswith('CC BY'):
+            assert record['creator'] and record['licenseURL'], name
     print(len(bundles), 'bundles,', len(files), 'distinct Wikimedia files')
 
 
