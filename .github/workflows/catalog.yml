@@ -1,0 +1,21 @@
+name: Validate catalog
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check data, images and bundle versions
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if git rev-parse --verify --quiet "$BASE^{commit}"; then
+            python3 scripts/check_catalog.py "$BASE"
+          else
+            python3 scripts/check_catalog.py
+          fi

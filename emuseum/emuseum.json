@@ -17465,7 +17465,7 @@
     "medium": "",
     "designation": "",
     "size": "너비 17cm, 가로 346cm",
-    "description": " ",
+    "description": "",
     "museum": "국립중앙박물관",
     "glsv": "1",
     "curation": "kncm_seohwa",
@@ -24196,29 +24196,6 @@
     "attribution": "국립중앙박물관 · 공공누리 제1유형"
   },
   {
-    "id": "PS0100100100500229200001",
-    "title": "해금강의 경치",
-    "artist": "심사정(沈師正, 1707-1769)",
-    "era": "조선",
-    "eraEN": "Joseon",
-    "medium": "지",
-    "designation": "",
-    "size": "",
-    "description": "심사정은 조선 후기의 대표적인 문인화가로서 남종화풍(南宗?風)을 토착화 시키는데 가장 큰 공헌을 한 화가이다. 그 역시 몇몇의 실경 사생 작품을 남기고 있는데 대부분 금강산을 그린 것이다. 이 「해암백구풍범」은 해금강의 경치를 표현한 것으로 추정되며, 바다 한가운데 떠있는 바위들을 중심으로 파도와 물새를 그렸다. 이 작품은 해금강을 표현한 동시대 여느 작가들의 그림과는 달리 실경의 특징을 부각시키기 위해 새로운 화법을 사용하기보다 그가 흔히 쓰던 남종화법을 사용하여 구성하였다.",
-    "museum": "국립중앙박물관",
-    "glsv": "1",
-    "curation": "kncm_seohwa",
-    "image": "https://begginer0110.github.io/masterpiece-privacy/emuseum/images/PS0100100100500229200001.webp",
-    "imageJPG": "https://begginer0110.github.io/masterpiece-privacy/emuseum/images/PS0100100100500229200001.jpg",
-    "dims": [
-      90,
-      90
-    ],
-    "pageURL": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500229200001",
-    "source": "emuseum",
-    "attribution": "국립중앙박물관 · 공공누리 제1유형"
-  },
-  {
     "id": "PS0100100100500227600000",
     "title": "전 허필필 산수도",
     "artist": "傳許필",
@@ -24238,29 +24215,6 @@
       700
     ],
     "pageURL": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500227600000",
-    "source": "emuseum",
-    "attribution": "국립중앙박물관 · 공공누리 제1유형"
-  },
-  {
-    "id": "PS0100100100500229200005",
-    "title": "단발령에서 바라본 금강산",
-    "artist": "정선(鄭敾, 1676-1759)",
-    "era": "조선",
-    "eraEN": "Joseon",
-    "medium": "지",
-    "designation": "",
-    "size": "",
-    "description": "단발령은「이곳에 오는 사람마다 머리를 깎고 중이 되고자 했다」는 데서 비롯된 지명이다. 단발령은 금강산 승람(勝覽)의 초입 부분이며 정선의 신묘년 『풍악도첩(風樂圖帖)』(덕수903)의 첫머리이기도 하다. 겸재의 다른 진경작품에 비하여 다소 필치가 소략하고 경물이 생략되어 있다.",
-    "museum": "국립중앙박물관",
-    "glsv": "1",
-    "curation": "kncm_seohwa",
-    "image": "https://begginer0110.github.io/masterpiece-privacy/emuseum/images/PS0100100100500229200005.webp",
-    "imageJPG": "https://begginer0110.github.io/masterpiece-privacy/emuseum/images/PS0100100100500229200005.jpg",
-    "dims": [
-      90,
-      90
-    ],
-    "pageURL": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500229200005",
     "source": "emuseum",
     "attribution": "국립중앙박물관 · 공공누리 제1유형"
   },
@@ -24330,29 +24284,6 @@
       700
     ],
     "pageURL": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500228800000",
-    "source": "emuseum",
-    "attribution": "국립중앙박물관 · 공공누리 제1유형"
-  },
-  {
-    "id": "PS0100100100500229200006",
-    "title": "정양사",
-    "artist": "정선(鄭敾, 1676-1759)",
-    "era": "조선",
-    "eraEN": "Joseon",
-    "medium": "지",
-    "designation": "",
-    "size": "",
-    "description": "화면이 부채꼴인 이 작품은 주 경물인 정양사뿐만 아니라 정양사에서 바라본 금강내산 전경을 담아내려 한 듯 전경도(全景圖)의 형식을 취하고 있는 것이 특징이다. 노련한 필치로 미루어 만년(晩年)에 그린 것으로 추정되며 ‘겸로(謙老)’라 관(款)하고 있다.",
-    "museum": "국립중앙박물관",
-    "glsv": "1",
-    "curation": "kncm_seohwa",
-    "image": "https://begginer0110.github.io/masterpiece-privacy/emuseum/images/PS0100100100500229200006.webp",
-    "imageJPG": "https://begginer0110.github.io/masterpiece-privacy/emuseum/images/PS0100100100500229200006.jpg",
-    "dims": [
-      90,
-      90
-    ],
-    "pageURL": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500229200006",
     "source": "emuseum",
     "attribution": "국립중앙박물관 · 공공누리 제1유형"
   },
@@ -24434,7 +24365,7 @@
     "medium": "지",
     "designation": "",
     "size": "세로 23cm, 가로 23.6cm",
-    "description": " ",
+    "description": "",
     "museum": "국립중앙박물관",
     "glsv": "1",
     "curation": "kncm_seohwa",
@@ -39338,7 +39269,7 @@
     "medium": "지",
     "designation": "",
     "size": "세로 104.5cm, 가로 23.4cm",
-    "description": " ",
+    "description": "",
     "museum": "국립중앙박물관",
     "glsv": "1",
     "curation": "kncm_seohwa",
@@ -39913,7 +39844,7 @@
     "medium": "사직",
     "designation": "",
     "size": "세로 51.8cm, 가로 40cm",
-    "description": " ",
+    "description": "",
     "museum": "국립중앙박물관",
     "glsv": "1",
     "curation": "kncm_seohwa",
@@ -40327,7 +40258,7 @@
     "medium": "사직",
     "designation": "",
     "size": "세로 29.5cm, 가로 27.2cm",
-    "description": " ",
+    "description": "",
     "museum": "국립중앙박물관",
     "glsv": "1",
     "curation": "kncm_seohwa",
@@ -42730,29 +42661,6 @@
       687
     ],
     "pageURL": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500132800002",
-    "source": "emuseum",
-    "attribution": "국립중앙박물관 · 공공누리 제1유형"
-  },
-  {
-    "id": "PS0100100100500209700047",
-    "title": "발을 씻는 늙은 승려",
-    "artist": "조영석(趙榮?, 1686~1761)",
-    "era": "조선",
-    "eraEN": "Joseon",
-    "medium": "사직",
-    "designation": "",
-    "size": "",
-    "description": "",
-    "museum": "국립중앙박물관",
-    "glsv": "1",
-    "curation": "kncm_seohwa",
-    "image": "https://begginer0110.github.io/masterpiece-privacy/emuseum/images/PS0100100100500209700047.webp",
-    "imageJPG": "https://begginer0110.github.io/masterpiece-privacy/emuseum/images/PS0100100100500209700047.jpg",
-    "dims": [
-      90,
-      90
-    ],
-    "pageURL": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500209700047",
     "source": "emuseum",
     "attribution": "국립중앙박물관 · 공공누리 제1유형"
   },
@@ -45168,29 +45076,6 @@
       606
     ],
     "pageURL": "https://www.emuseum.go.kr/detail?relicId=PS0100100100500300800000",
-    "source": "emuseum",
-    "attribution": "국립중앙박물관 · 공공누리 제1유형"
-  },
-  {
-    "id": "PS0100100200300145400000",
-    "title": "金銅阿彌陀三尊板佛坐像",
-    "artist": "",
-    "era": "통일신라",
-    "eraEN": "Unified Silla",
-    "medium": "금속",
-    "designation": "보물",
-    "size": "너비 20cm",
-    "description": "右端의 一部가 破損되었고 부분적인 龜裂과 腐蝕 있음.",
-    "museum": "국립경주박물관",
-    "glsv": "1",
-    "curation": "bomul",
-    "image": "https://begginer0110.github.io/masterpiece-privacy/emuseum/images/PS0100100200300145400000.webp",
-    "imageJPG": "https://begginer0110.github.io/masterpiece-privacy/emuseum/images/PS0100100200300145400000.jpg",
-    "dims": [
-      90,
-      90
-    ],
-    "pageURL": "https://www.emuseum.go.kr/detail?relicId=PS0100100200300145400000",
     "source": "emuseum",
     "attribution": "국립중앙박물관 · 공공누리 제1유형"
   },
@@ -49642,7 +49527,7 @@
     "medium": "",
     "designation": "",
     "size": "세로 55cm, 가로 78cm",
-    "description": " ",
+    "description": "",
     "museum": "국립중앙박물관",
     "glsv": "1",
     "curation": "kncm_seohwa",
