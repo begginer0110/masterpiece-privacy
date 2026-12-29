@@ -1,241 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>개인정보처리방침 | MasterpieceWidget</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #f9f9f9;
-      color: #1a1a1a;
-      line-height: 1.75;
-    }
-    .container {
-      max-width: 740px;
-      margin: 0 auto;
-      padding: 48px 24px 80px;
-    }
-    .lang-switch {
-      text-align: right;
-      margin-bottom: 32px;
-    }
-    .lang-switch button {
-      background: none;
-      border: 1px solid #ccc;
-      border-radius: 6px;
-      padding: 4px 12px;
-      font-size: 13px;
-      cursor: pointer;
-      color: #555;
-    }
-    .lang-switch button.active {
-      background: #1a1a1a;
-      color: #fff;
-      border-color: #1a1a1a;
-    }
-    h1 {
-      font-size: 28px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    .subtitle {
-      font-size: 14px;
-      color: #777;
-      margin-bottom: 40px;
-    }
-    h2 {
-      font-size: 17px;
-      font-weight: 600;
-      margin-top: 36px;
-      margin-bottom: 10px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid #e5e5e5;
-    }
-    p { margin-bottom: 10px; font-size: 15px; color: #333; }
-    ul { margin: 8px 0 10px 20px; }
-    li { font-size: 15px; color: #333; margin-bottom: 4px; }
-    .highlight-box {
-      background: #f0f7ff;
-      border-left: 3px solid #007aff;
-      border-radius: 6px;
-      padding: 14px 18px;
-      margin: 16px 0;
-      font-size: 15px;
-      color: #1a1a1a;
-    }
-    a { color: #007aff; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .contact-box {
-      background: #f5f5f5;
-      border-radius: 10px;
-      padding: 20px;
-      margin-top: 12px;
-      font-size: 14px;
-      color: #555;
-    }
-    .effective-date {
-      margin-top: 48px;
-      font-size: 13px;
-      color: #999;
-      text-align: right;
-    }
-    [lang-content] { display: none; }
-    [lang-content].visible { display: block; }
-  </style>
-</head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>명화 위젯 · Masterpiece Widget | Privacy</title>
+<style>
+:root{color-scheme:light dark}
+body{max-width:43rem;margin:0 auto;padding:2rem 1.2rem 5rem;font:1.05rem/1.75 system-ui,sans-serif;overflow-wrap:anywhere;word-break:keep-all}
+h1,h2{line-height:1.35;margin-top:1.5em}h2{font-size:1.2em}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+button{font:inherit;padding:.5rem .85rem;border:1px solid currentColor;border-radius:2rem;cursor:pointer}
+[aria-pressed=true]{background:#174b41;color:white}
+</style>
 <body>
-<div class="container">
-
-  <div class="lang-switch">
-    <button class="active" onclick="setLang('ko')">한국어</button>
-    <button onclick="setLang('en')">English</button>
-  </div>
-
-  <!-- ===== 한국어 ===== -->
-  <div lang-content="ko" class="visible">
-
-    <h1>개인정보처리방침</h1>
-    <p class="subtitle">MasterpieceWidget</p>
-
-    <div class="highlight-box">
-      MasterpieceWidget은 사용자의 개인정보를 수집하지 않습니다.<br>
-      모든 데이터는 사용자의 기기 안에만 저장됩니다.
-    </div>
-
-    <h2>1. 수집하는 정보</h2>
-    <p>MasterpieceWidget은 사용자를 식별하거나 추적하기 위한 어떠한 개인정보도 수집하지 않습니다. 앱이 기기에 저장하는 정보는 다음과 같습니다.</p>
-    <ul>
-      <li><strong>즐겨찾기 및 컬렉션:</strong> 사용자가 저장한 작품 목록. 기기 로컬 저장소에만 보관됩니다.</li>
-      <li><strong>위젯 설정:</strong> 선택한 컬렉션 그룹, 번들 등 위젯 표시 설정. 앱과 위젯 간 공유를 위해 기기 내 App Group에 저장됩니다.</li>
-      <li><strong>다운로드된 번들 이미지:</strong> 구매한 아트 번들 이미지. 기기 내 App Group 컨테이너에 저장됩니다.</li>
-    </ul>
-    <p>위 데이터는 외부 서버로 전송되지 않으며, 오직 기기 내에서만 사용됩니다.</p>
-
-    <h2>2. 수집하지 않는 정보</h2>
-    <ul>
-      <li>이름, 이메일, 전화번호 등 신원 정보</li>
-      <li>위치 정보</li>
-      <li>카메라, 마이크 데이터</li>
-      <li>행동 분석, 광고 추적 데이터</li>
-      <li>결제 정보 (인앱 결제는 Apple이 직접 처리)</li>
-    </ul>
-
-    <h2>3. 인앱 결제 (In-App Purchase)</h2>
-    <p>아트 번들 구매는 Apple의 StoreKit을 통해 처리됩니다. 결제 정보는 Apple에 의해 처리되며, 개발자는 어떠한 결제 정보에도 접근할 수 없습니다. Apple의 개인정보처리방침은 <a href="https://www.apple.com/legal/privacy/ko-ww/" target="_blank">여기</a>에서 확인하실 수 있습니다.</p>
-
-    <h2>4. 외부 서비스</h2>
-    <p>앱은 작품 이미지와 정보를 제공하기 위해 다음 공개 API 서비스에 접근합니다. 모든 요청은 작품 데이터 조회 목적으로만 사용되며, 사용자 개인정보는 전송되지 않습니다.</p>
-    <ul>
-      <li><strong>Art Institute of Chicago (AIC) API</strong> — 작품 탐색 및 검색. (<a href="https://www.artic.edu/terms" target="_blank">이용약관</a>)</li>
-      <li><strong>The Metropolitan Museum of Art API</strong> — 작품 탐색 및 검색. (<a href="https://www.metmuseum.org/information/terms-and-conditions" target="_blank">이용약관</a>)</li>
-      <li><strong>Cleveland Museum of Art Open Access API</strong> — 작품 탐색 및 검색.</li>
-      <li><strong>Smithsonian Institution Open Access API</strong> — 작품 탐색 및 검색. (<a href="https://www.si.edu/privacy" target="_blank">개인정보처리방침</a>)</li>
-      <li><strong>Europeana API</strong> — 작품 탐색 및 검색. (<a href="https://www.europeana.eu/en/rights/privacy-statement" target="_blank">개인정보처리방침</a>)</li>
-      <li><strong>Rijksmuseum API</strong> — 작품 탐색 및 검색. (<a href="https://www.rijksmuseum.nl/en/privacy-policy" target="_blank">개인정보처리방침</a>)</li>
-      <li><strong>Wikimedia Commons</strong> — 번들 작품 이미지 제공. (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank">개인정보처리방침</a>)</li>
-    </ul>
-
-    <h2>5. 추적(Tracking)</h2>
-    <p>MasterpieceWidget은 앱 추적 투명성(ATT) 프레임워크에 따른 추적을 수행하지 않습니다. 제3자 광고 네트워크, 분석 SDK, 행동 추적 도구를 사용하지 않습니다.</p>
-
-    <h2>6. 아동 개인정보 보호</h2>
-    <p>MasterpieceWidget은 만 14세 미만 아동으로부터 의도적으로 개인정보를 수집하지 않습니다. 앱은 어떠한 사용자로부터도 개인정보를 수집하지 않기 때문에 연령에 관계없이 동일하게 적용됩니다.</p>
-
-    <h2>7. 데이터 삭제</h2>
-    <p>앱을 삭제하면 기기에 저장된 모든 데이터(즐겨찾기, 컬렉션, 다운로드된 이미지, 위젯 설정)가 함께 삭제됩니다. 외부 서버에는 데이터가 저장되지 않으므로 별도의 삭제 요청은 필요하지 않습니다.</p>
-
-    <h2>8. 개인정보처리방침 변경</h2>
-    <p>본 방침이 변경될 경우 이 페이지에 업데이트되며, 상단의 시행일자가 함께 변경됩니다. 중요한 변경사항이 있을 경우 앱 업데이트 노트를 통해 안내합니다.</p>
-
-    <h2>9. 문의</h2>
-    <p>개인정보처리방침에 관한 문의사항이 있으시면 아래로 연락해 주세요.</p>
-    <div class="contact-box">
-      이메일: <a href="mailto:myredsky2002@naver.com">myredsky2002@naver.com</a>
-    </div>
-
-    <p class="effective-date">시행일자: 2026년 6월 1일</p>
-
-  </div>
-
-  <!-- ===== English ===== -->
-  <div lang-content="en">
-
-    <h1>Privacy Policy</h1>
-    <p class="subtitle">MasterpieceWidget</p>
-
-    <div class="highlight-box">
-      MasterpieceWidget does not collect any personal information.<br>
-      All data remains on your device only.
-    </div>
-
-    <h2>1. Information We Store</h2>
-    <p>MasterpieceWidget does not collect any personal data to identify or track users. The following information is stored locally on your device only:</p>
-    <ul>
-      <li><strong>Favorites &amp; Collections:</strong> Artworks you have saved. Stored only in local device storage.</li>
-      <li><strong>Widget Settings:</strong> Selected collection groups, bundles, and display preferences. Stored in the App Group container on your device for sharing between the app and widget.</li>
-      <li><strong>Downloaded Bundle Images:</strong> Art bundle images you have purchased. Stored in the App Group container on your device.</li>
-    </ul>
-    <p>None of this data is transmitted to external servers.</p>
-
-    <h2>2. Information We Do Not Collect</h2>
-    <ul>
-      <li>Name, email address, phone number, or any identifying information</li>
-      <li>Location data</li>
-      <li>Camera or microphone data</li>
-      <li>Behavioral analytics or advertising identifiers</li>
-      <li>Payment information (handled entirely by Apple)</li>
-    </ul>
-
-    <h2>3. In-App Purchases</h2>
-    <p>Art bundle purchases are processed through Apple's StoreKit. All payment information is handled by Apple, and the developer has no access to any payment data. You can review Apple's Privacy Policy <a href="https://www.apple.com/legal/privacy/en-ww/" target="_blank">here</a>.</p>
-
-    <h2>4. Third-Party Services</h2>
-    <p>The app accesses the following public APIs to display artwork images and information. All requests are used solely for retrieving artwork data; no personal information is transmitted.</p>
-    <ul>
-      <li><strong>Art Institute of Chicago (AIC) API</strong> — Artwork browsing and search. (<a href="https://www.artic.edu/terms" target="_blank">Terms</a>)</li>
-      <li><strong>The Metropolitan Museum of Art API</strong> — Artwork browsing and search. (<a href="https://www.metmuseum.org/information/terms-and-conditions" target="_blank">Terms</a>)</li>
-      <li><strong>Cleveland Museum of Art Open Access API</strong> — Artwork browsing and search.</li>
-      <li><strong>Smithsonian Institution Open Access API</strong> — Artwork browsing and search. (<a href="https://www.si.edu/privacy" target="_blank">Privacy Policy</a>)</li>
-      <li><strong>Europeana API</strong> — Artwork browsing and search. (<a href="https://www.europeana.eu/en/rights/privacy-statement" target="_blank">Privacy Policy</a>)</li>
-      <li><strong>Rijksmuseum API</strong> — Artwork browsing and search. (<a href="https://www.rijksmuseum.nl/en/privacy-policy" target="_blank">Privacy Policy</a>)</li>
-      <li><strong>Wikimedia Commons</strong> — Bundle artwork images. (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank">Privacy Policy</a>)</li>
-    </ul>
-
-    <h2>5. Tracking</h2>
-    <p>MasterpieceWidget does not perform any tracking as defined under Apple's App Tracking Transparency framework. We do not use third-party ad networks, analytics SDKs, or behavioral tracking tools.</p>
-
-    <h2>6. Children's Privacy</h2>
-    <p>MasterpieceWidget does not knowingly collect personal information from children under 13. Since we do not collect personal information from any user, this applies equally regardless of age.</p>
-
-    <h2>7. Data Deletion</h2>
-    <p>Uninstalling the app removes all locally stored data (favorites, collections, downloaded images, widget settings) from your device. No data deletion request is needed as no data is stored on external servers.</p>
-
-    <h2>8. Changes to This Policy</h2>
-    <p>Any updates to this policy will be reflected on this page with an updated effective date. Significant changes will be noted in the app's update release notes.</p>
-
-    <h2>9. Contact</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us:</p>
-    <div class="contact-box">
-      Email: <a href="mailto:myredsky2002@naver.com">myredsky2002@naver.com</a>
-    </div>
-
-    <p class="effective-date">Effective Date: June 1, 2026</p>
-
-  </div>
-
-</div>
-
+<nav><strong>Masterpiece Widget</strong><div>
+<button lang="ko" aria-pressed="true" aria-controls="ko" onclick="selectLanguage('ko')">한국어</button>
+<button lang="en" aria-pressed="false" aria-controls="en" onclick="selectLanguage('en')">English</button>
+</div></nav>
+<main>
+<article lang="ko" id="ko">
+<h1>개인정보 처리방침</h1>
+<p>2026년 12월 29일 개정안 · 명화 위젯 1.9 기준</p>
+<p>회원 가입은 필요하지 않습니다. 앱에는 광고 추적이나 행동 분석 도구가 없습니다. 작품을 검색하고 불러올 때는 아래 서비스와 통신합니다.</p>
+<h2>기기에 보관하는 정보</h2>
+<p>즐겨찾기, 그룹 이름과 구성, 위젯 설정, 작품 정보와 이미지, 다운로드한 번들은 기기에 저장합니다. 앱과 위젯은 App Group에서 필요한 정보를 공유합니다. 그룹 목록을 개발자 서버에 올리지 않습니다. 작품을 표시할 때 해당 이미지 주소로 요청을 보낼 수 있습니다.</p>
+<p>컬렉션에서 저장한 작품과 그룹을 삭제할 수 있습니다. 위젯 화면에는 시스템이 다시 그릴 때까지 이전 이미지가 남을 수 있습니다. 앱 삭제 시 앱의 로컬 데이터가 제거됩니다. ‘사진에 저장’을 선택하면 사진 추가 권한을 요청하며 저장한 사본은 앱을 삭제해도 사진 앱에 남습니다. 사본은 사진 앱에서 삭제하세요.</p>
+<h2>검색 및 번역</h2>
+<p>국립중앙박물관(e뮤지엄) 목록은 기기에서 검색합니다. 다른 기관에는 제출한 검색어나 앱 사전으로 변환한 표현을 보낼 수 있습니다. 검색 및 작품 조회 대상은 시카고 미술관, 메트로폴리탄 미술관, 클리블랜드 미술관, 스미스소니언, 암스테르담 국립미술관, Europeana, Wikimedia Commons입니다.</p>
+<p>외부 번역을 선택해 확인한 경우에만 해당 검색어와 언어 쌍을 MyMemory(Translated)에 보내며, 번역문으로 작품을 검색합니다. 민감한 내용은 입력하지 마세요. 이전 버전은 자동 번역을 사용하거나 e뮤지엄에 검색어를 암호화되지 않은 HTTP로 전송할 수 있습니다.</p>
+<h2>콘텐츠 제공처와 결제</h2>
+<p>앱과 위젯은 GitHub Pages에서 목록과 한국 유물 사진을, 각 기관과 연결된 이미지 제공처 및 Wikimedia에서 작품과 설명을 불러옵니다. 요청을 받은 서비스는 IP 주소, 요청 시각과 주소, 검색어나 작품 식별자를 자체 방침에 따라 처리하거나 보관할 수 있습니다. 원문 링크를 열면 해당 사이트의 방침이 적용됩니다.</p>
+<p>구매 및 복원이 제공되는 경우 Apple의 StoreKit이 결제를 처리하고 앱은 상품과 거래 상태를 확인합니다. 개발자는 카드 정보를 받지 않습니다. 기기의 다운로드 상태와 Apple 계정의 구매 기록은 별도입니다.</p>
+<h2>아동 및 문의</h2>
+<p>아동의 개인정보를 의도적으로 요청하지 않습니다. 개인정보 관련 문의나 정정 요청은 <a href="mailto:myredsky2002@naver.com">myredsky2002@naver.com</a>으로 보내 주세요. 변경 사항은 이 페이지에 게시합니다.</p>
+</article>
+<article lang="en" id="en">
+<h1>Privacy policy</h1>
+<p>Draft revised December 29, 2026 for Masterpiece Widget 1.9</p>
+<p>No account is required. The app has no advertising trackers or behavioral analytics. It contacts the services below to search for and display art.</p>
+<h2>On your device</h2>
+<p>Favorites, group names and contents, widget settings, artwork information, images and downloaded sets are stored locally. The app and widget share the necessary data through an App Group. We do not upload your collections to a developer server. Displaying a work can trigger a request for its image.</p>
+<p>Remove saved works and groups in Collections. A widget may still show an earlier image until the system refreshes it. Deleting the app removes local app data. Saving an image to Photos requests add-only permission. Copies remain after app deletion and can be deleted in Photos.</p>
+<h2>Search and translation</h2>
+<p>Search of the National Museum of Korea (eMuseum) catalog runs on your device. Other providers may receive the submitted query or terms from the built-in dictionary. Search and artwork providers include the Art Institute of Chicago, the Met, Cleveland Museum of Art, Smithsonian, Rijksmuseum, Europeana and Wikimedia Commons.</p>
+<p>Only when you confirm external translation for a search do we send the text and language pair to MyMemory (Translated) and use translated terms for search. Avoid sensitive information. Earlier versions may translate automatically or send queries to eMuseum over unencrypted HTTP.</p>
+<h2>Content and purchases</h2>
+<p>The app and widget fetch catalogs and Korean collection images from GitHub Pages and artwork and descriptions from institutions, their image hosts and Wikimedia. Services may process or retain IP addresses, request times, URLs, queries and artwork identifiers under their own policies. External links open sites with their own policies.</p>
+<p>Where available, purchases and restores use Apple StoreKit. The app checks product and transaction status. We receive no card details. Local downloads and Apple account purchase history are separate.</p>
+<h2>Children and contact</h2>
+<p>We do not knowingly request personal information from children. Send privacy questions or correction requests to <a href="mailto:myredsky2002@naver.com">myredsky2002@naver.com</a>. Changes will be posted here.</p>
+</article>
+</main>
+<footer><a href="https://www.apple.com/legal/privacy/">Apple</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> · <a href="https://mymemory.translated.net/doc/en/tos.php">MyMemory</a> · <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia</a> · <a href="https://www.si.edu/privacy">Smithsonian</a> · <a href="https://www.europeana.eu/en/rights/privacy-statement">Europeana</a> · <a href="https://www.rijksmuseum.nl/en/privacy-policy">Rijksmuseum</a> · <a href="https://www.artic.edu/terms">AIC</a> · <a href="https://www.metmuseum.org/information/terms-and-conditions">The Met</a></footer>
 <script>
-  function setLang(lang) {
-    document.querySelectorAll('[lang-content]').forEach(el => {
-      el.classList.toggle('visible', el.getAttribute('lang-content') === lang);
-    });
-    document.querySelectorAll('.lang-switch button').forEach(btn => {
-      btn.classList.toggle('active', btn.textContent.trim() === (lang === 'ko' ? '한국어' : 'English'));
-    });
-  }
+function selectLanguage(lang) {
+  document.documentElement.lang = lang
+  for (const button of document.querySelectorAll('button')) button.setAttribute('aria-pressed', String(button.lang === lang))
+  for (const article of document.querySelectorAll('article')) article.hidden = article.lang !== lang
+}
+selectLanguage(navigator.language.startsWith('ko') ? 'ko' : 'en')
 </script>
 </body>
 </html>
